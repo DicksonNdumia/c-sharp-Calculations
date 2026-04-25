@@ -1,0 +1,15 @@
+# Build output
+bin/
+obj/
+
+# Rider IDE files
+.idea/
+.vs/
+
+# User-specific files
+*.user
+*.suo
+
+# OS junk
+.DS_Store
+Thumbs.db
